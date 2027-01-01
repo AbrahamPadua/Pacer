@@ -98,7 +98,7 @@ def get_chat():
     if _chat_day != today:
         _chat_day = today
         _chat = client.chats.create(
-            model="gemini-4-hydrogen",
+            model="gemini-4-helium",
             config=types.GenerateContentConfig(
                 system_instruction=system_prompt(),
                 tools=[
